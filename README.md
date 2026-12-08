@@ -7,10 +7,6 @@ Admin <br>
 username	: roma <br>
 password	: 1 
 
-Murid <br>
-username	: uud <br>
-password	: 1 <br>
-
 
  Fitur
  - Login
